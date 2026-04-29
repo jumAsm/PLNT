@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plnt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Ojuju:wght@200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section id="page1" class="active">
+        <div class="main">
+            <h1 id="main-title">Plnt.</h1>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search for a plant">
+                <button id="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <div id="results-list" class="results-container" style="display: none;"></div>
+            <div class="description">
+                <p>Ever wondered what that plant in your room is actually called?<strong> Plnt.</strong> is here to help! 
+                   Just search for your favorite greens and get the names and facts without the boring stuff.</p>
+            </div>
+            <button id="random-btn">Get Random Plant</button>
+
+        </div>
+    </section>
+
+    <section id="page2">
+        <div class="details">
+            <div class="info-side">
+                <h2 id="plant-name">Plant Name</h2>
+
+                <div class="info-grid">
+                    <div class="info-block">
+                        <img src="sciName.svg" alt="Cycle" class="info-icon-img">
+                        <h3>Scientific Name</h3>
+                        <p id="sci-name">...</p>
+                    </div>
+
+                    <div class="info-block">
+                        <img src="otherName.svg" alt="Rank" class="info-icon-img">
+                        <h3>Other names</h3>
+                        <p id="other-names">...</p>
+                    </div>
+
+                    <div class="info-block">
+                        <img src="indoor.svg" alt="Link" class="info-icon-img">
+                        <h3>Indoor/Outdoor</h3>
+                         <p id="indoor">...</p>
+                    </div>
+                </div>
+                <button id="back-btn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="img-side">
+                <img src="plnt.png" alt="plant pic">
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
