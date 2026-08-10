@@ -6,7 +6,7 @@ const page2 = document.getElementById('page2');
 const searchInput = document.getElementById('search-input');
 const resultsList = document.getElementById('results-list');
 
-const apiKey = 'sk-XlRl69ebebedb2e1916725';
+const apiKey = '';
 
 function showPlantPage() {
     page1.style.display = 'none';
